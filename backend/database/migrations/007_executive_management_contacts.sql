@@ -42,7 +42,7 @@ INSERT INTO employees (
     surname,
     full_name,
     initials,
-    email,
+    
     phone,
     programme,
     position
